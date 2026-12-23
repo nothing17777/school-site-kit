@@ -1,0 +1,117 @@
+# Each event starts with "- date:". Add "no_school: yes" for days off.
+# Times use the 24-hour clock in quotes, for example "18:00".
+- date: 2026-08-12
+  title: First day of school
+  title_es: Primer día de clases
+- date: 2026-09-07
+  title: Labor Day
+  title_es: Día del Trabajo
+  no_school: yes
+- date: 2026-09-17
+  start: "18:00"
+  finish: "19:30"
+  title: Back to school night
+  title_es: Noche de regreso a clases
+  place: Multipurpose room
+  place_es: Salón multiusos
+- date: 2026-10-09
+  start: "09:30"
+  finish: "11:00"
+  title: Harvest walk
+  title_es: Caminata de la cosecha
+  place: Back field
+  place_es: Campo trasero
+- date: 2026-11-11
+  title: Veterans Day
+  title_es: Día de los Veteranos
+  no_school: yes
+- date: 2026-11-26
+  end: 2026-11-27
+  title: Thanksgiving break
+  title_es: Vacaciones de Acción de Gracias
+  no_school: yes
+- date: 2026-12-17
+  start: "18:00"
+  finish: "19:00"
+  title: Winter sing-along
+  title_es: Cantos de invierno
+  place: Multipurpose room
+  place_es: Salón multiusos
+- date: 2026-12-21
+  end: 2027-01-01
+  title: Winter break
+  title_es: Vacaciones de invierno
+  no_school: yes
+- date: 2027-01-04
+  title: Teacher planning day
+  title_es: Día de planificación para maestros
+  no_school: yes
+- date: 2027-01-05
+  title: Classes return
+  title_es: Regreso a clases
+- date: 2027-01-13
+  title: Early release
+  title_es: Salida temprana
+- date: 2027-01-18
+  title: Martin Luther King Jr. Day
+  title_es: Día de Martin Luther King Jr.
+  no_school: yes
+- date: 2027-01-21
+  start: "17:30"
+  finish: "19:00"
+  title: Family science night
+  title_es: Noche de ciencias en familia
+  place: Multipurpose room
+  place_es: Salón multiusos
+- date: 2027-01-28
+  start: "16:00"
+  finish: "17:30"
+  title: Family library evening
+  title_es: Tarde de biblioteca en familia
+  place: Library
+  place_es: Biblioteca
+- date: 2027-02-10
+  title: Early release
+  title_es: Salida temprana
+- date: 2027-02-15
+  title: Presidents' Day
+  title_es: Día de los Presidentes
+  no_school: yes
+- date: 2027-02-24
+  start: "15:15"
+  finish: "16:15"
+  title: Spelling circle
+  title_es: Círculo de ortografía
+  place: Library
+  place_es: Biblioteca
+- date: 2027-03-12
+  start: "10:00"
+  finish: "12:00"
+  title: Garden planting day
+  title_es: Día de siembra en el huerto
+  place: Back field
+  place_es: Campo trasero
+- date: 2027-03-29
+  end: 2027-04-02
+  title: Spring break
+  title_es: Vacaciones de primavera
+  no_school: yes
+- date: 2027-04-22
+  start: "17:00"
+  finish: "19:00"
+  title: Open house
+  title_es: Puertas abiertas
+- date: 2027-05-14
+  start: "09:00"
+  finish: "13:00"
+  title: Field day
+  title_es: Día de juegos al aire libre
+  place: Back field
+  place_es: Campo trasero
+- date: 2027-05-31
+  title: Memorial Day
+  title_es: Día de los Caídos
+  no_school: yes
+- date: 2027-06-04
+  title: Last day of school
+  title_es: Último día de clases

@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="es" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Calendario – Thistlewhistle School</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script src="../assets/flag.js"></script>
+<script type="module" src="../assets/menu.js"></script>
+<script type="module" src="../assets/calendar.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<div class="banner" role="region" aria-label="Aviso importante" id="banner"><p><strong>Aviso importante:</strong> Mañanas con hielo: si se retrasa la entrada, lo publicaremos aquí antes de las 6:30 a. m. Revise antes de salir de casa.</p></div>
+<header>
+  <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="20" class="f-primary"/><g class="s-sun" stroke-width="2.4" stroke-linecap="round"><path d="M20 30V19M20 19l-8-5M20 19l8-5M20 19V9M20 19l-9 3M20 19l9 3"/></g><g class="f-sun"><circle cx="11" cy="13" r="2.6"/><circle cx="29" cy="13" r="2.6"/><circle cx="20" cy="8" r="2.6"/><circle cx="10" cy="22.5" r="2.2"/><circle cx="30" cy="22.5" r="2.2"/></g></svg><span>Thistlewhistle School</span></a>
+  <a class="lang" href="../calendar.html" hreflang="en" lang="en">English</a>
+  <button type="button" class="menu-button js-only" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="news.html">Noticias</a></li><li><a href="calendar.html" aria-current="page">Calendario</a></li><li><a href="today.html">Horario de timbres</a></li><li><a href="lunch.html">Almuerzo</a></li><li><a href="staff.html">Personal</a></li><li><a href="documents.html">Documentos</a></li><li><a href="contact.html">Contacto</a></li><li><a href="search.html">Buscar</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><h1>Calendario</h1>
+  <div class="toolbar js-only">
+    <div role="group" aria-label="Vista del calendario" class="toggle">
+      <button type="button" data-view="month" aria-pressed="true">Vista mensual</button>
+      <button type="button" data-view="list" aria-pressed="false">Vista de lista</button>
+    </div>
+    <div class="stepper"><button type="button" id="prev">Mes anterior</button><button type="button" id="next">Mes siguiente</button></div>
+    <button type="button" data-print>Imprimir</button>
+  </div>
+  <p id="cal-status" class="sr" role="status"></p>
+  <div id="view-month"><section class="month" data-month="2026-08" aria-labelledby="m-2026-08">
+    <h2 id="m-2026-08">agosto de 2026</h2>
+    <table class="grid" aria-labelledby="m-2026-08"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td data-date="2026-08-01" class="">
+      <span class="num">1</span></td></tr><tr><td data-date="2026-08-02" class="">
+      <span class="num">2</span></td><td data-date="2026-08-03" class="">
+      <span class="num">3</span></td><td data-date="2026-08-04" class="">
+      <span class="num">4</span></td><td data-date="2026-08-05" class="">
+      <span class="num">5</span></td><td data-date="2026-08-06" class="">
+      <span class="num">6</span></td><td data-date="2026-08-07" class="">
+      <span class="num">7</span></td><td data-date="2026-08-08" class="">
+      <span class="num">8</span></td></tr><tr><td data-date="2026-08-09" class="">
+      <span class="num">9</span></td><td data-date="2026-08-10" class="">
+      <span class="num">10</span></td><td data-date="2026-08-11" class="">
+      <span class="num">11</span></td><td data-date="2026-08-12" class="">
+      <span class="num">12</span><span class="ev">Primer día de clases</span></td><td data-date="2026-08-13" class="">
+      <span class="num">13</span></td><td data-date="2026-08-14" class="">
+      <span class="num">14</span></td><td data-date="2026-08-15" class="">
+      <span class="num">15</span></td></tr><tr><td data-date="2026-08-16" class="">
+      <span class="num">16</span></td><td data-date="2026-08-17" class="">
+      <span class="num">17</span></td><td data-date="2026-08-18" class="">
+      <span class="num">18</span></td><td data-date="2026-08-19" class="">
+      <span class="num">19</span></td><td data-date="2026-08-20" class="">
+      <span class="num">20</span></td><td data-date="2026-08-21" class="">
+      <span class="num">21</span></td><td data-date="2026-08-22" class="">
+      <span class="num">22</span></td></tr><tr><td data-date="2026-08-23" class="">
+      <span class="num">23</span></td><td data-date="2026-08-24" class="">
+      <span class="num">24</span></td><td data-date="2026-08-25" class="">
+      <span class="num">25</span></td><td data-date="2026-08-26" class="">
+      <span class="num">26</span></td><td data-date="2026-08-27" class="">
+      <span class="num">27</span></td><td data-date="2026-08-28" class="">
+      <span class="num">28</span></td><td data-date="2026-08-29" class="">
+      <span class="num">29</span></td></tr><tr><td data-date="2026-08-30" class="">
+      <span class="num">30</span></td><td data-date="2026-08-31" class="">
+      <span class="num">31</span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2026-08-12">
+    <p class="when"><time datetime="2026-08-12">mié, 12 de ago</time></p>
+    <div><h3>Primer día de clases</h3>
+    <p>Todo el día</p></div></li></ul></div>
+  </section><section class="month" data-month="2026-09" aria-labelledby="m-2026-09">
+    <h2 id="m-2026-09">septiembre de 2026</h2>
+    <table class="grid" aria-labelledby="m-2026-09"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td data-date="2026-09-01" class="">
+      <span class="num">1</span></td><td data-date="2026-09-02" class="">
+      <span class="num">2</span></td><td data-date="2026-09-03" class="">
+      <span class="num">3</span></td><td data-date="2026-09-04" class="">
+      <span class="num">4</span></td><td data-date="2026-09-05" class="">
+      <span class="num">5</span></td></tr><tr><td data-date="2026-09-06" class="">
+      <span class="num">6</span></td><td data-date="2026-09-07" class="closed">
+      <span class="num">7</span><span class="ev">Día del Trabajo <span class="sr">(No hay clases)</span></span></td><td data-date="2026-09-08" class="">
+      <span class="num">8</span></td><td data-date="2026-09-09" class="">
+      <span class="num">9</span></td><td data-date="2026-09-10" class="">
+      <span class="num">10</span></td><td data-date="2026-09-11" class="">
+      <span class="num">11</span></td><td data-date="2026-09-12" class="">
+      <span class="num">12</span></td></tr><tr><td data-date="2026-09-13" class="">
+      <span class="num">13</span></td><td data-date="2026-09-14" class="">
+      <span class="num">14</span></td><td data-date="2026-09-15" class="">
+      <span class="num">15</span></td><td data-date="2026-09-16" class="">
+      <span class="num">16</span></td><td data-date="2026-09-17" class="">
+      <span class="num">17</span><span class="ev">Noche de regreso a clases</span></td><td data-date="2026-09-18" class="">
+      <span class="num">18</span></td><td data-date="2026-09-19" class="">
+      <span class="num">19</span></td></tr><tr><td data-date="2026-09-20" class="">
+      <span class="num">20</span></td><td data-date="2026-09-21" class="">
+      <span class="num">21</span></td><td data-date="2026-09-22" class="">
+      <span class="num">22</span></td><td data-date="2026-09-23" class="">
+      <span class="num">23</span></td><td data-date="2026-09-24" class="">
+      <span class="num">24</span></td><td data-date="2026-09-25" class="">
+      <span class="num">25</span></td><td data-date="2026-09-26" class="">
+      <span class="num">26</span></td></tr><tr><td data-date="2026-09-27" class="">
+      <span class="num">27</span></td><td data-date="2026-09-28" class="">
+      <span class="num">28</span></td><td data-date="2026-09-29" class="">
+      <span class="num">29</span></td><td data-date="2026-09-30" class="">
+      <span class="num">30</span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2026-09-07">
+    <p class="when"><time datetime="2026-09-07">lun, 7 de sep</time></p>
+    <div><h3>Día del Trabajo</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2026-09-17">
+    <p class="when"><time datetime="2026-09-17">jue, 17 de sep</time></p>
+    <div><h3>Noche de regreso a clases</h3>
+    <p>6:00 p.m. – 7:30 p.m. · Salón multiusos</p></div></li></ul></div>
+  </section><section class="month" data-month="2026-10" aria-labelledby="m-2026-10">
+    <h2 id="m-2026-10">octubre de 2026</h2>
+    <table class="grid" aria-labelledby="m-2026-10"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td data-date="2026-10-01" class="">
+      <span class="num">1</span></td><td data-date="2026-10-02" class="">
+      <span class="num">2</span></td><td data-date="2026-10-03" class="">
+      <span class="num">3</span></td></tr><tr><td data-date="2026-10-04" class="">
+      <span class="num">4</span></td><td data-date="2026-10-05" class="">
+      <span class="num">5</span></td><td data-date="2026-10-06" class="">
+      <span class="num">6</span></td><td data-date="2026-10-07" class="">
+      <span class="num">7</span></td><td data-date="2026-10-08" class="">
+      <span class="num">8</span></td><td data-date="2026-10-09" class="">
+      <span class="num">9</span><span class="ev">Caminata de la cosecha</span></td><td data-date="2026-10-10" class="">
+      <span class="num">10</span></td></tr><tr><td data-date="2026-10-11" class="">
+      <span class="num">11</span></td><td data-date="2026-10-12" class="">
+      <span class="num">12</span></td><td data-date="2026-10-13" class="">
+      <span class="num">13</span></td><td data-date="2026-10-14" class="">
+      <span class="num">14</span></td><td data-date="2026-10-15" class="">
+      <span class="num">15</span></td><td data-date="2026-10-16" class="">
+      <span class="num">16</span></td><td data-date="2026-10-17" class="">
+      <span class="num">17</span></td></tr><tr><td data-date="2026-10-18" class="">
+      <span class="num">18</span></td><td data-date="2026-10-19" class="">
+      <span class="num">19</span></td><td data-date="2026-10-20" class="">
+      <span class="num">20</span></td><td data-date="2026-10-21" class="">
+      <span class="num">21</span></td><td data-date="2026-10-22" class="">
+      <span class="num">22</span></td><td data-date="2026-10-23" class="">
+      <span class="num">23</span></td><td data-date="2026-10-24" class="">
+      <span class="num">24</span></td></tr><tr><td data-date="2026-10-25" class="">
+      <span class="num">25</span></td><td data-date="2026-10-26" class="">
+      <span class="num">26</span></td><td data-date="2026-10-27" class="">
+      <span class="num">27</span></td><td data-date="2026-10-28" class="">
+      <span class="num">28</span></td><td data-date="2026-10-29" class="">
+      <span class="num">29</span></td><td data-date="2026-10-30" class="">
+      <span class="num">30</span></td><td data-date="2026-10-31" class="">
+      <span class="num">31</span></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2026-10-09">
+    <p class="when"><time datetime="2026-10-09">vie, 9 de oct</time></p>
+    <div><h3>Caminata de la cosecha</h3>
+    <p>9:30 a.m. – 11:00 a.m. · Campo trasero</p></div></li></ul></div>
+  </section><section class="month" data-month="2026-11" aria-labelledby="m-2026-11">
+    <h2 id="m-2026-11">noviembre de 2026</h2>
+    <table class="grid" aria-labelledby="m-2026-11"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td data-date="2026-11-01" class="">
+      <span class="num">1</span></td><td data-date="2026-11-02" class="">
+      <span class="num">2</span></td><td data-date="2026-11-03" class="">
+      <span class="num">3</span></td><td data-date="2026-11-04" class="">
+      <span class="num">4</span></td><td data-date="2026-11-05" class="">
+      <span class="num">5</span></td><td data-date="2026-11-06" class="">
+      <span class="num">6</span></td><td data-date="2026-11-07" class="">
+      <span class="num">7</span></td></tr><tr><td data-date="2026-11-08" class="">
+      <span class="num">8</span></td><td data-date="2026-11-09" class="">
+      <span class="num">9</span></td><td data-date="2026-11-10" class="">
+      <span class="num">10</span></td><td data-date="2026-11-11" class="closed">
+      <span class="num">11</span><span class="ev">Día de los Veteranos <span class="sr">(No hay clases)</span></span></td><td data-date="2026-11-12" class="">
+      <span class="num">12</span></td><td data-date="2026-11-13" class="">
+      <span class="num">13</span></td><td data-date="2026-11-14" class="">
+      <span class="num">14</span></td></tr><tr><td data-date="2026-11-15" class="">
+      <span class="num">15</span></td><td data-date="2026-11-16" class="">
+      <span class="num">16</span></td><td data-date="2026-11-17" class="">
+      <span class="num">17</span></td><td data-date="2026-11-18" class="">
+      <span class="num">18</span></td><td data-date="2026-11-19" class="">
+      <span class="num">19</span></td><td data-date="2026-11-20" class="">
+      <span class="num">20</span></td><td data-date="2026-11-21" class="">
+      <span class="num">21</span></td></tr><tr><td data-date="2026-11-22" class="">
+      <span class="num">22</span></td><td data-date="2026-11-23" class="">
+      <span class="num">23</span></td><td data-date="2026-11-24" class="">
+      <span class="num">24</span></td><td data-date="2026-11-25" class="">
+      <span class="num">25</span></td><td data-date="2026-11-26" class="closed">
+      <span class="num">26</span><span class="ev">Vacaciones de Acción de Gracias <span class="sr">(No hay clases)</span></span></td><td data-date="2026-11-27" class="closed">
+      <span class="num">27</span><span class="ev">Vacaciones de Acción de Gracias <span class="sr">(No hay clases)</span></span></td><td data-date="2026-11-28" class="">
+      <span class="num">28</span></td></tr><tr><td data-date="2026-11-29" class="">
+      <span class="num">29</span></td><td data-date="2026-11-30" class="">
+      <span class="num">30</span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2026-11-11">
+    <p class="when"><time datetime="2026-11-11">mié, 11 de nov</time></p>
+    <div><h3>Día de los Veteranos</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2026-11-27">
+    <p class="when"><time datetime="2026-11-26">jue, 26 de nov</time> – <time datetime="2026-11-27">vie, 27 de nov</time></p>
+    <div><h3>Vacaciones de Acción de Gracias</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li></ul></div>
+  </section><section class="month" data-month="2026-12" aria-labelledby="m-2026-12">
+    <h2 id="m-2026-12">diciembre de 2026</h2>
+    <table class="grid" aria-labelledby="m-2026-12"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td data-date="2026-12-01" class="">
+      <span class="num">1</span></td><td data-date="2026-12-02" class="">
+      <span class="num">2</span></td><td data-date="2026-12-03" class="">
+      <span class="num">3</span></td><td data-date="2026-12-04" class="">
+      <span class="num">4</span></td><td data-date="2026-12-05" class="">
+      <span class="num">5</span></td></tr><tr><td data-date="2026-12-06" class="">
+      <span class="num">6</span></td><td data-date="2026-12-07" class="">
+      <span class="num">7</span></td><td data-date="2026-12-08" class="">
+      <span class="num">8</span></td><td data-date="2026-12-09" class="">
+      <span class="num">9</span></td><td data-date="2026-12-10" class="">
+      <span class="num">10</span></td><td data-date="2026-12-11" class="">
+      <span class="num">11</span></td><td data-date="2026-12-12" class="">
+      <span class="num">12</span></td></tr><tr><td data-date="2026-12-13" class="">
+      <span class="num">13</span></td><td data-date="2026-12-14" class="">
+      <span class="num">14</span></td><td data-date="2026-12-15" class="">
+      <span class="num">15</span></td><td data-date="2026-12-16" class="">
+      <span class="num">16</span></td><td data-date="2026-12-17" class="">
+      <span class="num">17</span><span class="ev">Cantos de invierno</span></td><td data-date="2026-12-18" class="">
+      <span class="num">18</span></td><td data-date="2026-12-19" class="">
+      <span class="num">19</span></td></tr><tr><td data-date="2026-12-20" class="">
+      <span class="num">20</span></td><td data-date="2026-12-21" class="closed">
+      <span class="num">21</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-22" class="closed">
+      <span class="num">22</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-23" class="closed">
+      <span class="num">23</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-24" class="closed">
+      <span class="num">24</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-25" class="closed">
+      <span class="num">25</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-26" class="closed">
+      <span class="num">26</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td></tr><tr><td data-date="2026-12-27" class="closed">
+      <span class="num">27</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-28" class="closed">
+      <span class="num">28</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-29" class="closed">
+      <span class="num">29</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-30" class="closed">
+      <span class="num">30</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2026-12-31" class="closed">
+      <span class="num">31</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2026-12-17">
+    <p class="when"><time datetime="2026-12-17">jue, 17 de dic</time></p>
+    <div><h3>Cantos de invierno</h3>
+    <p>6:00 p.m. – 7:00 p.m. · Salón multiusos</p></div></li><li data-until="2027-01-01">
+    <p class="when"><time datetime="2026-12-21">lun, 21 de dic</time> – <time datetime="2027-01-01">vie, 1 de ene</time></p>
+    <div><h3>Vacaciones de invierno</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li></ul></div>
+  </section><section class="month" data-month="2027-01" aria-labelledby="m-2027-01">
+    <h2 id="m-2027-01">enero de 2027</h2>
+    <table class="grid" aria-labelledby="m-2027-01"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td data-date="2027-01-01" class="closed">
+      <span class="num">1</span><span class="ev">Vacaciones de invierno <span class="sr">(No hay clases)</span></span></td><td data-date="2027-01-02" class="">
+      <span class="num">2</span></td></tr><tr><td data-date="2027-01-03" class="">
+      <span class="num">3</span></td><td data-date="2027-01-04" class="closed">
+      <span class="num">4</span><span class="ev">Día de planificación para maestros <span class="sr">(No hay clases)</span></span></td><td data-date="2027-01-05" class="">
+      <span class="num">5</span><span class="ev">Regreso a clases</span></td><td data-date="2027-01-06" class="">
+      <span class="num">6</span></td><td data-date="2027-01-07" class="">
+      <span class="num">7</span></td><td data-date="2027-01-08" class="">
+      <span class="num">8</span></td><td data-date="2027-01-09" class="">
+      <span class="num">9</span></td></tr><tr><td data-date="2027-01-10" class="">
+      <span class="num">10</span></td><td data-date="2027-01-11" class="">
+      <span class="num">11</span></td><td data-date="2027-01-12" class="">
+      <span class="num">12</span></td><td data-date="2027-01-13" class="">
+      <span class="num">13</span><span class="ev">Salida temprana</span></td><td data-date="2027-01-14" class="">
+      <span class="num">14</span></td><td data-date="2027-01-15" class="">
+      <span class="num">15</span></td><td data-date="2027-01-16" class="">
+      <span class="num">16</span></td></tr><tr><td data-date="2027-01-17" class="">
+      <span class="num">17</span></td><td data-date="2027-01-18" class="closed">
+      <span class="num">18</span><span class="ev">Día de Martin Luther King Jr. <span class="sr">(No hay clases)</span></span></td><td data-date="2027-01-19" class="">
+      <span class="num">19</span></td><td data-date="2027-01-20" class="">
+      <span class="num">20</span></td><td data-date="2027-01-21" class="">
+      <span class="num">21</span><span class="ev">Noche de ciencias en familia</span></td><td data-date="2027-01-22" class="">
+      <span class="num">22</span></td><td data-date="2027-01-23" class="">
+      <span class="num">23</span></td></tr><tr><td data-date="2027-01-24" class="">
+      <span class="num">24</span></td><td data-date="2027-01-25" class="">
+      <span class="num">25</span></td><td data-date="2027-01-26" class="">
+      <span class="num">26</span></td><td data-date="2027-01-27" class="">
+      <span class="num">27</span></td><td data-date="2027-01-28" class="">
+      <span class="num">28</span><span class="ev">Tarde de biblioteca en familia</span></td><td data-date="2027-01-29" class="">
+      <span class="num">29</span></td><td data-date="2027-01-30" class="">
+      <span class="num">30</span></td></tr><tr><td data-date="2027-01-31" class="">
+      <span class="num">31</span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2027-01-01">
+    <p class="when"><time datetime="2026-12-21">lun, 21 de dic</time> – <time datetime="2027-01-01">vie, 1 de ene</time></p>
+    <div><h3>Vacaciones de invierno</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-01-04">
+    <p class="when"><time datetime="2027-01-04">lun, 4 de ene</time></p>
+    <div><h3>Día de planificación para maestros</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-01-05">
+    <p class="when"><time datetime="2027-01-05">mar, 5 de ene</time></p>
+    <div><h3>Regreso a clases</h3>
+    <p>Todo el día</p></div></li><li data-until="2027-01-13">
+    <p class="when"><time datetime="2027-01-13">mié, 13 de ene</time></p>
+    <div><h3>Salida temprana</h3>
+    <p>Todo el día</p></div></li><li data-until="2027-01-18">
+    <p class="when"><time datetime="2027-01-18">lun, 18 de ene</time></p>
+    <div><h3>Día de Martin Luther King Jr.</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-01-21">
+    <p class="when"><time datetime="2027-01-21">jue, 21 de ene</time></p>
+    <div><h3>Noche de ciencias en familia</h3>
+    <p>5:30 p.m. – 7:00 p.m. · Salón multiusos</p></div></li><li data-until="2027-01-28">
+    <p class="when"><time datetime="2027-01-28">jue, 28 de ene</time></p>
+    <div><h3>Tarde de biblioteca en familia</h3>
+    <p>4:00 p.m. – 5:30 p.m. · Biblioteca</p></div></li></ul></div>
+  </section><section class="month" data-month="2027-02" aria-labelledby="m-2027-02">
+    <h2 id="m-2027-02">febrero de 2027</h2>
+    <table class="grid" aria-labelledby="m-2027-02"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td data-date="2027-02-01" class="">
+      <span class="num">1</span></td><td data-date="2027-02-02" class="">
+      <span class="num">2</span></td><td data-date="2027-02-03" class="">
+      <span class="num">3</span></td><td data-date="2027-02-04" class="">
+      <span class="num">4</span></td><td data-date="2027-02-05" class="">
+      <span class="num">5</span></td><td data-date="2027-02-06" class="">
+      <span class="num">6</span></td></tr><tr><td data-date="2027-02-07" class="">
+      <span class="num">7</span></td><td data-date="2027-02-08" class="">
+      <span class="num">8</span></td><td data-date="2027-02-09" class="">
+      <span class="num">9</span></td><td data-date="2027-02-10" class="">
+      <span class="num">10</span><span class="ev">Salida temprana</span></td><td data-date="2027-02-11" class="">
+      <span class="num">11</span></td><td data-date="2027-02-12" class="">
+      <span class="num">12</span></td><td data-date="2027-02-13" class="">
+      <span class="num">13</span></td></tr><tr><td data-date="2027-02-14" class="">
+      <span class="num">14</span></td><td data-date="2027-02-15" class="closed">
+      <span class="num">15</span><span class="ev">Día de los Presidentes <span class="sr">(No hay clases)</span></span></td><td data-date="2027-02-16" class="">
+      <span class="num">16</span></td><td data-date="2027-02-17" class="">
+      <span class="num">17</span></td><td data-date="2027-02-18" class="">
+      <span class="num">18</span></td><td data-date="2027-02-19" class="">
+      <span class="num">19</span></td><td data-date="2027-02-20" class="">
+      <span class="num">20</span></td></tr><tr><td data-date="2027-02-21" class="">
+      <span class="num">21</span></td><td data-date="2027-02-22" class="">
+      <span class="num">22</span></td><td data-date="2027-02-23" class="">
+      <span class="num">23</span></td><td data-date="2027-02-24" class="">
+      <span class="num">24</span><span class="ev">Círculo de ortografía</span></td><td data-date="2027-02-25" class="">
+      <span class="num">25</span></td><td data-date="2027-02-26" class="">
+      <span class="num">26</span></td><td data-date="2027-02-27" class="">
+      <span class="num">27</span></td></tr><tr><td data-date="2027-02-28" class="">
+      <span class="num">28</span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2027-02-10">
+    <p class="when"><time datetime="2027-02-10">mié, 10 de feb</time></p>
+    <div><h3>Salida temprana</h3>
+    <p>Todo el día</p></div></li><li data-until="2027-02-15">
+    <p class="when"><time datetime="2027-02-15">lun, 15 de feb</time></p>
+    <div><h3>Día de los Presidentes</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-02-24">
+    <p class="when"><time datetime="2027-02-24">mié, 24 de feb</time></p>
+    <div><h3>Círculo de ortografía</h3>
+    <p>3:15 p.m. – 4:15 p.m. · Biblioteca</p></div></li></ul></div>
+  </section><section class="month" data-month="2027-03" aria-labelledby="m-2027-03">
+    <h2 id="m-2027-03">marzo de 2027</h2>
+    <table class="grid" aria-labelledby="m-2027-03"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td data-date="2027-03-01" class="">
+      <span class="num">1</span></td><td data-date="2027-03-02" class="">
+      <span class="num">2</span></td><td data-date="2027-03-03" class="">
+      <span class="num">3</span></td><td data-date="2027-03-04" class="">
+      <span class="num">4</span></td><td data-date="2027-03-05" class="">
+      <span class="num">5</span></td><td data-date="2027-03-06" class="">
+      <span class="num">6</span></td></tr><tr><td data-date="2027-03-07" class="">
+      <span class="num">7</span></td><td data-date="2027-03-08" class="">
+      <span class="num">8</span></td><td data-date="2027-03-09" class="">
+      <span class="num">9</span></td><td data-date="2027-03-10" class="">
+      <span class="num">10</span></td><td data-date="2027-03-11" class="">
+      <span class="num">11</span></td><td data-date="2027-03-12" class="">
+      <span class="num">12</span><span class="ev">Día de siembra en el huerto</span></td><td data-date="2027-03-13" class="">
+      <span class="num">13</span></td></tr><tr><td data-date="2027-03-14" class="">
+      <span class="num">14</span></td><td data-date="2027-03-15" class="">
+      <span class="num">15</span></td><td data-date="2027-03-16" class="">
+      <span class="num">16</span></td><td data-date="2027-03-17" class="">
+      <span class="num">17</span></td><td data-date="2027-03-18" class="">
+      <span class="num">18</span></td><td data-date="2027-03-19" class="">
+      <span class="num">19</span></td><td data-date="2027-03-20" class="">
+      <span class="num">20</span></td></tr><tr><td data-date="2027-03-21" class="">
+      <span class="num">21</span></td><td data-date="2027-03-22" class="">
+      <span class="num">22</span></td><td data-date="2027-03-23" class="">
+      <span class="num">23</span></td><td data-date="2027-03-24" class="">
+      <span class="num">24</span></td><td data-date="2027-03-25" class="">
+      <span class="num">25</span></td><td data-date="2027-03-26" class="">
+      <span class="num">26</span></td><td data-date="2027-03-27" class="">
+      <span class="num">27</span></td></tr><tr><td data-date="2027-03-28" class="">
+      <span class="num">28</span></td><td data-date="2027-03-29" class="closed">
+      <span class="num">29</span><span class="ev">Vacaciones de primavera <span class="sr">(No hay clases)</span></span></td><td data-date="2027-03-30" class="closed">
+      <span class="num">30</span><span class="ev">Vacaciones de primavera <span class="sr">(No hay clases)</span></span></td><td data-date="2027-03-31" class="closed">
+      <span class="num">31</span><span class="ev">Vacaciones de primavera <span class="sr">(No hay clases)</span></span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2027-03-12">
+    <p class="when"><time datetime="2027-03-12">vie, 12 de mar</time></p>
+    <div><h3>Día de siembra en el huerto</h3>
+    <p>10:00 a.m. – 12:00 p.m. · Campo trasero</p></div></li><li data-until="2027-04-02">
+    <p class="when"><time datetime="2027-03-29">lun, 29 de mar</time> – <time datetime="2027-04-02">vie, 2 de abr</time></p>
+    <div><h3>Vacaciones de primavera</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li></ul></div>
+  </section><section class="month" data-month="2027-04" aria-labelledby="m-2027-04">
+    <h2 id="m-2027-04">abril de 2027</h2>
+    <table class="grid" aria-labelledby="m-2027-04"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td data-date="2027-04-01" class="closed">
+      <span class="num">1</span><span class="ev">Vacaciones de primavera <span class="sr">(No hay clases)</span></span></td><td data-date="2027-04-02" class="closed">
+      <span class="num">2</span><span class="ev">Vacaciones de primavera <span class="sr">(No hay clases)</span></span></td><td data-date="2027-04-03" class="">
+      <span class="num">3</span></td></tr><tr><td data-date="2027-04-04" class="">
+      <span class="num">4</span></td><td data-date="2027-04-05" class="">
+      <span class="num">5</span></td><td data-date="2027-04-06" class="">
+      <span class="num">6</span></td><td data-date="2027-04-07" class="">
+      <span class="num">7</span></td><td data-date="2027-04-08" class="">
+      <span class="num">8</span></td><td data-date="2027-04-09" class="">
+      <span class="num">9</span></td><td data-date="2027-04-10" class="">
+      <span class="num">10</span></td></tr><tr><td data-date="2027-04-11" class="">
+      <span class="num">11</span></td><td data-date="2027-04-12" class="">
+      <span class="num">12</span></td><td data-date="2027-04-13" class="">
+      <span class="num">13</span></td><td data-date="2027-04-14" class="">
+      <span class="num">14</span></td><td data-date="2027-04-15" class="">
+      <span class="num">15</span></td><td data-date="2027-04-16" class="">
+      <span class="num">16</span></td><td data-date="2027-04-17" class="">
+      <span class="num">17</span></td></tr><tr><td data-date="2027-04-18" class="">
+      <span class="num">18</span></td><td data-date="2027-04-19" class="">
+      <span class="num">19</span></td><td data-date="2027-04-20" class="">
+      <span class="num">20</span></td><td data-date="2027-04-21" class="">
+      <span class="num">21</span></td><td data-date="2027-04-22" class="">
+      <span class="num">22</span><span class="ev">Puertas abiertas</span></td><td data-date="2027-04-23" class="">
+      <span class="num">23</span></td><td data-date="2027-04-24" class="">
+      <span class="num">24</span></td></tr><tr><td data-date="2027-04-25" class="">
+      <span class="num">25</span></td><td data-date="2027-04-26" class="">
+      <span class="num">26</span></td><td data-date="2027-04-27" class="">
+      <span class="num">27</span></td><td data-date="2027-04-28" class="">
+      <span class="num">28</span></td><td data-date="2027-04-29" class="">
+      <span class="num">29</span></td><td data-date="2027-04-30" class="">
+      <span class="num">30</span></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2027-04-02">
+    <p class="when"><time datetime="2027-03-29">lun, 29 de mar</time> – <time datetime="2027-04-02">vie, 2 de abr</time></p>
+    <div><h3>Vacaciones de primavera</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-04-22">
+    <p class="when"><time datetime="2027-04-22">jue, 22 de abr</time></p>
+    <div><h3>Puertas abiertas</h3>
+    <p>5:00 p.m. – 7:00 p.m.</p></div></li></ul></div>
+  </section><section class="month" data-month="2027-05" aria-labelledby="m-2027-05">
+    <h2 id="m-2027-05">mayo de 2027</h2>
+    <table class="grid" aria-labelledby="m-2027-05"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td data-date="2027-05-01" class="">
+      <span class="num">1</span></td></tr><tr><td data-date="2027-05-02" class="">
+      <span class="num">2</span></td><td data-date="2027-05-03" class="">
+      <span class="num">3</span></td><td data-date="2027-05-04" class="">
+      <span class="num">4</span></td><td data-date="2027-05-05" class="">
+      <span class="num">5</span></td><td data-date="2027-05-06" class="">
+      <span class="num">6</span></td><td data-date="2027-05-07" class="">
+      <span class="num">7</span></td><td data-date="2027-05-08" class="">
+      <span class="num">8</span></td></tr><tr><td data-date="2027-05-09" class="">
+      <span class="num">9</span></td><td data-date="2027-05-10" class="">
+      <span class="num">10</span></td><td data-date="2027-05-11" class="">
+      <span class="num">11</span></td><td data-date="2027-05-12" class="">
+      <span class="num">12</span></td><td data-date="2027-05-13" class="">
+      <span class="num">13</span></td><td data-date="2027-05-14" class="">
+      <span class="num">14</span><span class="ev">Día de juegos al aire libre</span></td><td data-date="2027-05-15" class="">
+      <span class="num">15</span></td></tr><tr><td data-date="2027-05-16" class="">
+      <span class="num">16</span></td><td data-date="2027-05-17" class="">
+      <span class="num">17</span></td><td data-date="2027-05-18" class="">
+      <span class="num">18</span></td><td data-date="2027-05-19" class="">
+      <span class="num">19</span></td><td data-date="2027-05-20" class="">
+      <span class="num">20</span></td><td data-date="2027-05-21" class="">
+      <span class="num">21</span></td><td data-date="2027-05-22" class="">
+      <span class="num">22</span></td></tr><tr><td data-date="2027-05-23" class="">
+      <span class="num">23</span></td><td data-date="2027-05-24" class="">
+      <span class="num">24</span></td><td data-date="2027-05-25" class="">
+      <span class="num">25</span></td><td data-date="2027-05-26" class="">
+      <span class="num">26</span></td><td data-date="2027-05-27" class="">
+      <span class="num">27</span></td><td data-date="2027-05-28" class="">
+      <span class="num">28</span></td><td data-date="2027-05-29" class="">
+      <span class="num">29</span></td></tr><tr><td data-date="2027-05-30" class="">
+      <span class="num">30</span></td><td data-date="2027-05-31" class="closed">
+      <span class="num">31</span><span class="ev">Día de los Caídos <span class="sr">(No hay clases)</span></span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2027-05-14">
+    <p class="when"><time datetime="2027-05-14">vie, 14 de may</time></p>
+    <div><h3>Día de juegos al aire libre</h3>
+    <p>9:00 a.m. – 1:00 p.m. · Campo trasero</p></div></li><li data-until="2027-05-31">
+    <p class="when"><time datetime="2027-05-31">lun, 31 de may</time></p>
+    <div><h3>Día de los Caídos</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li></ul></div>
+  </section><section class="month" data-month="2027-06" aria-labelledby="m-2027-06">
+    <h2 id="m-2027-06">junio de 2027</h2>
+    <table class="grid" aria-labelledby="m-2027-06"><thead><tr><th scope="col"><abbr title="domingo">dom</abbr></th><th scope="col"><abbr title="lunes">lun</abbr></th><th scope="col"><abbr title="martes">mar</abbr></th><th scope="col"><abbr title="miércoles">mié</abbr></th><th scope="col"><abbr title="jueves">jue</abbr></th><th scope="col"><abbr title="viernes">vie</abbr></th><th scope="col"><abbr title="sábado">sáb</abbr></th></tr></thead>
+    <tbody><tr><td class="blank"></td><td class="blank"></td><td data-date="2027-06-01" class="">
+      <span class="num">1</span></td><td data-date="2027-06-02" class="">
+      <span class="num">2</span></td><td data-date="2027-06-03" class="">
+      <span class="num">3</span></td><td data-date="2027-06-04" class="">
+      <span class="num">4</span><span class="ev">Último día de clases</span></td><td data-date="2027-06-05" class="">
+      <span class="num">5</span></td></tr><tr><td data-date="2027-06-06" class="">
+      <span class="num">6</span></td><td data-date="2027-06-07" class="">
+      <span class="num">7</span></td><td data-date="2027-06-08" class="">
+      <span class="num">8</span></td><td data-date="2027-06-09" class="">
+      <span class="num">9</span></td><td data-date="2027-06-10" class="">
+      <span class="num">10</span></td><td data-date="2027-06-11" class="">
+      <span class="num">11</span></td><td data-date="2027-06-12" class="">
+      <span class="num">12</span></td></tr><tr><td data-date="2027-06-13" class="">
+      <span class="num">13</span></td><td data-date="2027-06-14" class="">
+      <span class="num">14</span></td><td data-date="2027-06-15" class="">
+      <span class="num">15</span></td><td data-date="2027-06-16" class="">
+      <span class="num">16</span></td><td data-date="2027-06-17" class="">
+      <span class="num">17</span></td><td data-date="2027-06-18" class="">
+      <span class="num">18</span></td><td data-date="2027-06-19" class="">
+      <span class="num">19</span></td></tr><tr><td data-date="2027-06-20" class="">
+      <span class="num">20</span></td><td data-date="2027-06-21" class="">
+      <span class="num">21</span></td><td data-date="2027-06-22" class="">
+      <span class="num">22</span></td><td data-date="2027-06-23" class="">
+      <span class="num">23</span></td><td data-date="2027-06-24" class="">
+      <span class="num">24</span></td><td data-date="2027-06-25" class="">
+      <span class="num">25</span></td><td data-date="2027-06-26" class="">
+      <span class="num">26</span></td></tr><tr><td data-date="2027-06-27" class="">
+      <span class="num">27</span></td><td data-date="2027-06-28" class="">
+      <span class="num">28</span></td><td data-date="2027-06-29" class="">
+      <span class="num">29</span></td><td data-date="2027-06-30" class="">
+      <span class="num">30</span></td><td class="blank"></td><td class="blank"></td><td class="blank"></td></tr></tbody></table>
+    <div class="month-agenda"><ul class="events"><li data-until="2027-06-04">
+    <p class="when"><time datetime="2027-06-04">vie, 4 de jun</time></p>
+    <div><h3>Último día de clases</h3>
+    <p>Todo el día</p></div></li></ul></div>
+  </section></div>
+  <section id="view-list" aria-labelledby="h-list"><h2 id="h-list">Vista de lista</h2>
+    <ul class="events"><li data-until="2027-01-01">
+    <p class="when"><time datetime="2026-12-21">lun, 21 de dic</time> – <time datetime="2027-01-01">vie, 1 de ene</time></p>
+    <div><h3>Vacaciones de invierno</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-01-04">
+    <p class="when"><time datetime="2027-01-04">lun, 4 de ene</time></p>
+    <div><h3>Día de planificación para maestros</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-01-05">
+    <p class="when"><time datetime="2027-01-05">mar, 5 de ene</time></p>
+    <div><h3>Regreso a clases</h3>
+    <p>Todo el día</p></div></li><li data-until="2027-01-13">
+    <p class="when"><time datetime="2027-01-13">mié, 13 de ene</time></p>
+    <div><h3>Salida temprana</h3>
+    <p>Todo el día</p></div></li><li data-until="2027-01-18">
+    <p class="when"><time datetime="2027-01-18">lun, 18 de ene</time></p>
+    <div><h3>Día de Martin Luther King Jr.</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-01-21">
+    <p class="when"><time datetime="2027-01-21">jue, 21 de ene</time></p>
+    <div><h3>Noche de ciencias en familia</h3>
+    <p>5:30 p.m. – 7:00 p.m. · Salón multiusos</p></div></li><li data-until="2027-01-28">
+    <p class="when"><time datetime="2027-01-28">jue, 28 de ene</time></p>
+    <div><h3>Tarde de biblioteca en familia</h3>
+    <p>4:00 p.m. – 5:30 p.m. · Biblioteca</p></div></li><li data-until="2027-02-10">
+    <p class="when"><time datetime="2027-02-10">mié, 10 de feb</time></p>
+    <div><h3>Salida temprana</h3>
+    <p>Todo el día</p></div></li><li data-until="2027-02-15">
+    <p class="when"><time datetime="2027-02-15">lun, 15 de feb</time></p>
+    <div><h3>Día de los Presidentes</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-02-24">
+    <p class="when"><time datetime="2027-02-24">mié, 24 de feb</time></p>
+    <div><h3>Círculo de ortografía</h3>
+    <p>3:15 p.m. – 4:15 p.m. · Biblioteca</p></div></li><li data-until="2027-03-12">
+    <p class="when"><time datetime="2027-03-12">vie, 12 de mar</time></p>
+    <div><h3>Día de siembra en el huerto</h3>
+    <p>10:00 a.m. – 12:00 p.m. · Campo trasero</p></div></li><li data-until="2027-04-02">
+    <p class="when"><time datetime="2027-03-29">lun, 29 de mar</time> – <time datetime="2027-04-02">vie, 2 de abr</time></p>
+    <div><h3>Vacaciones de primavera</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-04-22">
+    <p class="when"><time datetime="2027-04-22">jue, 22 de abr</time></p>
+    <div><h3>Puertas abiertas</h3>
+    <p>5:00 p.m. – 7:00 p.m.</p></div></li><li data-until="2027-05-14">
+    <p class="when"><time datetime="2027-05-14">vie, 14 de may</time></p>
+    <div><h3>Día de juegos al aire libre</h3>
+    <p>9:00 a.m. – 1:00 p.m. · Campo trasero</p></div></li><li data-until="2027-05-31">
+    <p class="when"><time datetime="2027-05-31">lun, 31 de may</time></p>
+    <div><h3>Día de los Caídos</h3>
+    <p><strong class="tag tag-closed">No hay clases</strong> </p></div></li><li data-until="2027-06-04">
+    <p class="when"><time datetime="2027-06-04">vie, 4 de jun</time></p>
+    <div><h3>Último día de clases</h3>
+    <p>Todo el día</p></div></li></ul></section>
+  <section class="card no-print" aria-labelledby="h-sub"><h2 id="h-sub">Agregue este calendario a su teléfono</h2>
+    <p>Copie el enlace de este archivo en su aplicación de calendario: <a href="calendar.ics">Archivo de calendario (.ics)</a></p></section></main>
+<footer>
+  <p>Thistlewhistle School · 14 Dandelion Lane, Pebblewick (an invented town) · <a href="tel:555-0140">555-0140</a></p>
+  <p class="demo">Este es un sitio de demostración. Thistlewhistle School no es una escuela real.</p>
+</footer>
+<script type="application/json" id="data">{"lang":"es","t":{"langName":"Español","otherLang":"English","skip":"Saltar al contenido principal","menu":"Menú","mainNav":"Principal","home":"Inicio","news":"Noticias","calendar":"Calendario","today":"Horario de timbres","lunch":"Almuerzo","staff":"Personal","documents":"Documentos","contact":"Contacto","search":"Buscar","emergency":"Aviso importante","demo":"Este es un sitio de demostración. Thistlewhistle School no es una escuela real.","welcome":"Bienvenidos a","todayAt":"Hoy en la escuela","seeBells":"Ver el horario de timbres","upcoming":"Próximamente","allEvents":"Calendario completo","latestNews":"Últimas noticias","allNews":"Todas las noticias","quick":"Encuéntrelo rápido","allDay":"Todo el día","noSchool":"No hay clases","nothingPlanned":"Todavía no hay nada en el calendario.","month":"Vista mensual","list":"Vista de lista","view":"Vista del calendario","prev":"Mes anterior","next":"Mes siguiente","subscribe":"Agregue este calendario a su teléfono","subscribeHelp":"Copie el enlace de este archivo en su aplicación de calendario:","calendarFile":"Archivo de calendario (.ics)","print":"Imprimir","schedules":"Todos los horarios","specialDays":"Días con un horario diferente","period":"Bloque","starts":"Empieza","ends":"Termina","date":"Fecha","schedule":"Horario","now":"Ahora","nextUp":"Sigue","timeLeft":"Tiempo restante","untilStart":"Tiempo para que empiece","dayDone":"Las clases de hoy han terminado.","weekend":"Hoy no hay clases: es fin de semana.","closed":"Hoy no hay clases:","beforeYear":"El año escolar todavía no ha comenzado.","afterYear":"El año escolar ha terminado. Feliz verano.","nextDay":"Próximo día de clases:","pause":"Pausar la cuenta regresiva","resume":"Reanudar la cuenta regresiva","zoneNote":"Las horas son las de la escuela","needsJs":"La cuenta regresiva necesita JavaScript. Todos los horarios aparecen abajo.","menuItem":"En el menú","day":"Día","week":"Semana del","contains":"Contiene","noAllergens":"Sin alérgenos indicados","vegetarian":"Vegetariano","allergyNote":"El menú puede cambiar. Si su hijo o hija tiene una alergia, confirme con la oficina.","find":"Buscar por nombre o cargo","department":"Departamento","allDepartments":"Todos los departamentos","name":"Nombre","role":"Cargo","email":"Correo electrónico","phone":"Teléfono","shown":"Personas mostradas","office":"Oficina","teaching":"Enseñanza","support":"Apoyo estudiantil","health":"Salud","address":"Dirección","hours":"Horario de oficina","searchLabel":"Buscar en este sitio","results":"Resultados","noResults":"No hay resultados. Pruebe con una palabra más corta o diferente.","searchNeedsJs":"La búsqueda necesita JavaScript. Use el menú para llegar a cada sección.","milk":"Leche","eggs":"Huevo","fish":"Pescado","shellfish":"Mariscos","tree-nuts":"Frutos secos","peanuts":"Cacahuates","wheat":"Trigo","soy":"Soya","sesame":"Sésamo"},"timezone":"America/Los_Angeles"}</script>
+</body>
+</html>

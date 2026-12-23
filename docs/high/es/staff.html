@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es" data-root="../">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'self'">
+<title>Personal – Thistlewhistle School</title>
+<link rel="stylesheet" href="../assets/style.css">
+<link rel="icon" href="../assets/icon.svg" type="image/svg+xml">
+<script src="../assets/flag.js"></script>
+<script type="module" src="../assets/menu.js"></script>
+<script type="module" src="../assets/staff.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Saltar al contenido principal</a>
+<div class="banner" role="region" aria-label="Aviso importante" id="banner"><p><strong>Aviso importante:</strong> Mañanas con hielo: si se retrasa la entrada, lo publicaremos aquí antes de las 6:30 a. m. Revise antes de salir de casa.</p></div>
+<header>
+  <a class="brand" href="index.html"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><circle cx="20" cy="20" r="20" class="f-primary"/><g class="s-sun" stroke-width="2.4" stroke-linecap="round"><path d="M20 30V19M20 19l-8-5M20 19l8-5M20 19V9M20 19l-9 3M20 19l9 3"/></g><g class="f-sun"><circle cx="11" cy="13" r="2.6"/><circle cx="29" cy="13" r="2.6"/><circle cx="20" cy="8" r="2.6"/><circle cx="10" cy="22.5" r="2.2"/><circle cx="30" cy="22.5" r="2.2"/></g></svg><span>Thistlewhistle School</span></a>
+  <a class="lang" href="../staff.html" hreflang="en" lang="en">English</a>
+  <button type="button" class="menu-button js-only" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav id="nav" aria-label="Principal"><ul><li><a href="index.html">Inicio</a></li><li><a href="news.html">Noticias</a></li><li><a href="calendar.html">Calendario</a></li><li><a href="today.html">Horario de timbres</a></li><li><a href="lunch.html">Almuerzo</a></li><li><a href="staff.html" aria-current="page">Personal</a></li><li><a href="documents.html">Documentos</a></li><li><a href="contact.html">Contacto</a></li><li><a href="search.html">Buscar</a></li></ul></nav>
+</header>
+<main id="main" tabindex="-1"><h1>Personal</h1>
+  <form class="filters js-only" role="search" aria-label="Buscar por nombre o cargo">
+    <label>Buscar por nombre o cargo <input type="search" id="staff-query" autocomplete="off"></label>
+    <label>Departamento <select id="staff-dept"><option value="">Todos los departamentos</option><option value="office">Oficina</option><option value="teaching">Enseñanza</option><option value="support">Apoyo estudiantil</option><option value="health">Salud</option></select></label>
+  </form>
+  <p id="staff-count" role="status" class="meta"></p>
+  <ul class="cards people"><li class="card" data-dept="office" data-text="Odalys Fernbrook Dirección">
+    <h2>Odalys Fernbrook</h2><p>Dirección</p><p class="meta">Oficina</p>
+    <p><a href="mailto:o.fernbrook@example.org">o.fernbrook@example.org</a><br><a href="tel:555-0141">555-0141</a></p></li><li class="card" data-dept="office" data-text="Tobin Marrowgate Administración de la oficina">
+    <h2>Tobin Marrowgate</h2><p>Administración de la oficina</p><p class="meta">Oficina</p>
+    <p><a href="mailto:t.marrowgate@example.org">t.marrowgate@example.org</a><br><a href="tel:555-0140">555-0140</a></p></li><li class="card" data-dept="teaching" data-text="Priya Lanternwood Maestra de kínder">
+    <h2>Priya Lanternwood</h2><p>Maestra de kínder</p><p class="meta">Enseñanza</p>
+    <p><a href="mailto:p.lanternwood@example.org">p.lanternwood@example.org</a></p></li><li class="card" data-dept="teaching" data-text="Desmond Quillfeather Maestro de 1.º y 2.º grado">
+    <h2>Desmond Quillfeather</h2><p>Maestro de 1.º y 2.º grado</p><p class="meta">Enseñanza</p>
+    <p><a href="mailto:d.quillfeather@example.org">d.quillfeather@example.org</a></p></li><li class="card" data-dept="teaching" data-text="Ximena Alderpost Maestra de 3.º y 4.º grado">
+    <h2>Ximena Alderpost</h2><p>Maestra de 3.º y 4.º grado</p><p class="meta">Enseñanza</p>
+    <p><a href="mailto:x.alderpost@example.org">x.alderpost@example.org</a></p></li><li class="card" data-dept="teaching" data-text="Callum Brightwater Maestro de 5.º y 6.º grado">
+    <h2>Callum Brightwater</h2><p>Maestro de 5.º y 6.º grado</p><p class="meta">Enseñanza</p>
+    <p><a href="mailto:c.brightwater@example.org">c.brightwater@example.org</a></p></li><li class="card" data-dept="teaching" data-text="Noor Pennyroyal Arte y música">
+    <h2>Noor Pennyroyal</h2><p>Arte y música</p><p class="meta">Enseñanza</p>
+    <p><a href="mailto:n.pennyroyal@example.org">n.pennyroyal@example.org</a></p></li><li class="card" data-dept="support" data-text="Ansel Ridgemont Especialista en lectura">
+    <h2>Ansel Ridgemont</h2><p>Especialista en lectura</p><p class="meta">Apoyo estudiantil</p>
+    <p><a href="mailto:a.ridgemont@example.org">a.ridgemont@example.org</a></p></li><li class="card" data-dept="support" data-text="Marisol Teasdale Consejería">
+    <h2>Marisol Teasdale</h2><p>Consejería</p><p class="meta">Apoyo estudiantil</p>
+    <p><a href="mailto:m.teasdale@example.org">m.teasdale@example.org</a><br><a href="tel:555-0143">555-0143</a></p></li><li class="card" data-dept="health" data-text="Hollis Umberfield Enfermería">
+    <h2>Hollis Umberfield</h2><p>Enfermería</p><p class="meta">Salud</p>
+    <p><a href="mailto:h.umberfield@example.org">h.umberfield@example.org</a><br><a href="tel:555-0144">555-0144</a></p></li><li class="card" data-dept="support" data-text="Juniper Oakhollow Encargada de la cocina">
+    <h2>Juniper Oakhollow</h2><p>Encargada de la cocina</p><p class="meta">Apoyo estudiantil</p>
+    <p><a href="mailto:j.oakhollow@example.org">j.oakhollow@example.org</a></p></li></ul></main>
+<footer>
+  <p>Thistlewhistle School · 14 Dandelion Lane, Pebblewick (an invented town) · <a href="tel:555-0140">555-0140</a></p>
+  <p class="demo">Este es un sitio de demostración. Thistlewhistle School no es una escuela real.</p>
+</footer>
+<script type="application/json" id="data">{"lang":"es","t":{"langName":"Español","otherLang":"English","skip":"Saltar al contenido principal","menu":"Menú","mainNav":"Principal","home":"Inicio","news":"Noticias","calendar":"Calendario","today":"Horario de timbres","lunch":"Almuerzo","staff":"Personal","documents":"Documentos","contact":"Contacto","search":"Buscar","emergency":"Aviso importante","demo":"Este es un sitio de demostración. Thistlewhistle School no es una escuela real.","welcome":"Bienvenidos a","todayAt":"Hoy en la escuela","seeBells":"Ver el horario de timbres","upcoming":"Próximamente","allEvents":"Calendario completo","latestNews":"Últimas noticias","allNews":"Todas las noticias","quick":"Encuéntrelo rápido","allDay":"Todo el día","noSchool":"No hay clases","nothingPlanned":"Todavía no hay nada en el calendario.","month":"Vista mensual","list":"Vista de lista","view":"Vista del calendario","prev":"Mes anterior","next":"Mes siguiente","subscribe":"Agregue este calendario a su teléfono","subscribeHelp":"Copie el enlace de este archivo en su aplicación de calendario:","calendarFile":"Archivo de calendario (.ics)","print":"Imprimir","schedules":"Todos los horarios","specialDays":"Días con un horario diferente","period":"Bloque","starts":"Empieza","ends":"Termina","date":"Fecha","schedule":"Horario","now":"Ahora","nextUp":"Sigue","timeLeft":"Tiempo restante","untilStart":"Tiempo para que empiece","dayDone":"Las clases de hoy han terminado.","weekend":"Hoy no hay clases: es fin de semana.","closed":"Hoy no hay clases:","beforeYear":"El año escolar todavía no ha comenzado.","afterYear":"El año escolar ha terminado. Feliz verano.","nextDay":"Próximo día de clases:","pause":"Pausar la cuenta regresiva","resume":"Reanudar la cuenta regresiva","zoneNote":"Las horas son las de la escuela","needsJs":"La cuenta regresiva necesita JavaScript. Todos los horarios aparecen abajo.","menuItem":"En el menú","day":"Día","week":"Semana del","contains":"Contiene","noAllergens":"Sin alérgenos indicados","vegetarian":"Vegetariano","allergyNote":"El menú puede cambiar. Si su hijo o hija tiene una alergia, confirme con la oficina.","find":"Buscar por nombre o cargo","department":"Departamento","allDepartments":"Todos los departamentos","name":"Nombre","role":"Cargo","email":"Correo electrónico","phone":"Teléfono","shown":"Personas mostradas","office":"Oficina","teaching":"Enseñanza","support":"Apoyo estudiantil","health":"Salud","address":"Dirección","hours":"Horario de oficina","searchLabel":"Buscar en este sitio","results":"Resultados","noResults":"No hay resultados. Pruebe con una palabra más corta o diferente.","searchNeedsJs":"La búsqueda necesita JavaScript. Use el menú para llegar a cada sección.","milk":"Leche","eggs":"Huevo","fish":"Pescado","shellfish":"Mariscos","tree-nuts":"Frutos secos","peanuts":"Cacahuates","wheat":"Trigo","soy":"Soya","sesame":"Sésamo"}}</script>
+</body>
+</html>

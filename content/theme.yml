@@ -1,0 +1,32 @@
+# Change "use" to switch the whole look of the website.
+use: elementary
+
+elementary:
+  headings: rounded
+  paper: "#fdf5e9"
+  card: "#fffdf8"
+  ink: "#2e2340"
+  muted: "#5a4f6e"
+  primary: "#4b2e7a"
+  on-primary: "#ffffff"
+  accent: "#ffc54d"
+  link: "#5a2ca0"
+  focus: "#a8380a"
+  sky: "#d6edf0"
+  hill: "#8cbf7a"
+  sun: "#ffb627"
+
+high:
+  headings: serif
+  paper: "#f3f4f1"
+  card: "#ffffff"
+  ink: "#13233a"
+  muted: "#47546a"
+  primary: "#14406b"
+  on-primary: "#ffffff"
+  accent: "#e9b7a2"
+  link: "#93301c"
+  focus: "#0a5fc2"
+  sky: "#dbe5ef"
+  hill: "#6f9484"
+  sun: "#eda83a"

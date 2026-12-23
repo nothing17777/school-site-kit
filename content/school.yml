@@ -1,0 +1,14 @@
+# Basic facts about the school. Lines ending in _es are the Spanish version.
+name: Thistlewhistle School
+tagline: A small school where every child is known by name.
+tagline_es: Una escuela pequeña donde cada estudiante es conocido por su nombre.
+address: 14 Dandelion Lane, Pebblewick (an invented town)
+phone: 555-0140
+email: office@example.org
+office_hours: Monday to Friday, 7:30 am to 3:30 pm
+office_hours_es: Lunes a viernes, de 7:30 a. m. a 3:30 p. m.
+timezone: America/Los_Angeles
+first_day: 2026-08-12
+last_day: 2027-06-04
+# English comes first. Remove "es" to publish in English only.
+languages: [en, es]

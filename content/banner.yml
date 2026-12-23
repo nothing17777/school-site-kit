@@ -1,0 +1,4 @@
+# The notice at the top of every page. Set show to "no" to remove it.
+show: yes
+message: "Icy mornings: if the start of school is delayed, we post it here by 6:30 am. Check before you leave home."
+message_es: "Mañanas con hielo: si se retrasa la entrada, lo publicaremos aquí antes de las 6:30 a. m. Revise antes de salir de casa."

@@ -1,0 +1,9 @@
+node_modules/
+.browsers/
+dist/
+test-results/
+playwright-report/
+.shots/
+.DS_Store
+._*
+.test-site/

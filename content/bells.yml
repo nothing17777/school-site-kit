@@ -1,0 +1,42 @@
+# Which schedule each weekday follows, and the days that are different.
+weekdays:
+  monday: regular
+  tuesday: regular
+  wednesday: regular
+  thursday: regular
+  friday: regular
+special_days:
+  - { date: 2027-01-05, schedule: late-start }
+  - { date: 2027-01-13, schedule: early-release }
+  - { date: 2027-02-10, schedule: early-release }
+  - { date: 2027-03-26, schedule: early-release }
+  - { date: 2027-06-04, schedule: early-release }
+schedules:
+  regular:
+    name: Regular day
+    name_es: Día regular
+    periods:
+      - { name: Morning circle, name_es: Círculo de la mañana, start: "08:15", end: "08:30" }
+      - { name: Block 1, name_es: Bloque 1, start: "08:30", end: "10:00" }
+      - { name: Recess, name_es: Recreo, start: "10:00", end: "10:20" }
+      - { name: Block 2, name_es: Bloque 2, start: "10:20", end: "11:45" }
+      - { name: Lunch, name_es: Almuerzo, start: "11:45", end: "12:30" }
+      - { name: Block 3, name_es: Bloque 3, start: "12:30", end: "13:45" }
+      - { name: Block 4, name_es: Bloque 4, start: "13:50", end: "14:45" }
+  early-release:
+    name: Early release
+    name_es: Salida temprana
+    periods:
+      - { name: Morning circle, name_es: Círculo de la mañana, start: "08:15", end: "08:25" }
+      - { name: Block 1, name_es: Bloque 1, start: "08:25", end: "09:30" }
+      - { name: Block 2, name_es: Bloque 2, start: "09:35", end: "10:40" }
+      - { name: Lunch, name_es: Almuerzo, start: "10:40", end: "11:15" }
+      - { name: Block 3, name_es: Bloque 3, start: "11:15", end: "12:15" }
+  late-start:
+    name: Late start
+    name_es: Entrada tarde
+    periods:
+      - { name: Block 1, name_es: Bloque 1, start: "10:00", end: "11:00" }
+      - { name: Lunch, name_es: Almuerzo, start: "11:00", end: "11:45" }
+      - { name: Block 2, name_es: Bloque 2, start: "11:45", end: "13:15" }
+      - { name: Block 3, name_es: Bloque 3, start: "13:20", end: "14:45" }

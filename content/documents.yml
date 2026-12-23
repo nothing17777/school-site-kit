@@ -1,0 +1,13 @@
+# Files live in the "files" folder. Files ending in .md become web pages, which work better than PDFs on phones.
+- title: Family handbook
+  title_es: Manual para familias
+  about: Arrival, attendance, pick-up and how to reach us.
+  about_es: Llegada, asistencia, salida y cómo comunicarse con nosotros.
+  file: family-handbook.md
+  file_es: family-handbook.es.md
+- title: Supply list
+  title_es: Lista de útiles
+  about: What to bring for the school year.
+  about_es: Qué traer para el año escolar.
+  file: supply-list.txt
+  file_es: supply-list.es.txt
