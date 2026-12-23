@@ -91,7 +91,7 @@ test('a YAML syntax error gets a plain explanation', () => {
 });
 
 test('an unreadable theme colour is refused', () => {
-  const problems = problemsAfter('theme.yml', (t) => t.replace('muted: "#5a4f6e"', 'muted: "#cccccc"'));
+  const problems = problemsAfter('theme.yml', (t) => t.replace('muted: "#4c5850"', 'muted: "#cccccc"'));
   assert.match(problems[0].message, /too faint to read/);
 });
 

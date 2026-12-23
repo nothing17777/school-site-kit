@@ -72,7 +72,7 @@ export function build(options: { content: string; out: string; theme?: string; d
   const { colours, headings } = site.theme;
   const fonts = headings === 'serif'
     ? '"Iowan Old Style", "Palatino Linotype", Palatino, "Book Antiqua", Georgia, serif'
-    : 'ui-rounded, "SF Pro Rounded", "Hiragino Maru Gothic ProN", "Nunito", "Trebuchet MS", sans-serif';
+    : 'inherit';
   const variables = Object.entries(colours).map(([name, value]) => `--${name}:${value}`).join(';');
   const art = Object.keys(colours).map((n) => `.f-${n}{fill:var(--${n})}.s-${n}{stroke:var(--${n})}`).join('');
   write('assets/style.css', `:root{${variables};--headings:${fonts}}\n${art}\n${readFileSync(join(source, 'style.css'), 'utf8')}`);

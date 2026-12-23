@@ -9,7 +9,7 @@ export const LANGUAGES = ['en', 'es'];
 export const ALLERGENS = ['milk', 'eggs', 'fish', 'shellfish', 'tree-nuts', 'peanuts', 'wheat', 'soy', 'sesame'];
 export const DEPARTMENTS = ['office', 'teaching', 'support', 'health'];
 const WEEKDAYS = ['sunday', 'monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday'];
-export const COLOURS = ['paper', 'card', 'ink', 'muted', 'primary', 'on-primary', 'accent', 'link', 'focus', 'sky', 'hill', 'sun'];
+export const COLOURS = ['paper', 'card', 'ink', 'muted', 'primary', 'on-primary', 'accent', 'link', 'focus', 'sun'];
 
 export type Event = {
   id: string; date: string; end: string; start?: number; finish?: number;
@@ -87,7 +87,7 @@ function readTheme(yaml: Yaml, override?: string): Theme {
     return { name, headings: '', colours: {} };
   }
   const block = yaml.record(name);
-  const headings = block.oneOf('headings', ['rounded', 'serif']);
+  const headings = block.oneOf('headings', ['sans', 'serif']);
   const colours: { [key: string]: string } = {};
   for (const key of COLOURS) {
     const value = block.text(key, '"#1a2b3c"');

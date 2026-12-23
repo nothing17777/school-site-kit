@@ -1,5 +1,5 @@
 // One function per page. All of them return the content of <main>; layout() adds the rest.
-import { hillside, logo } from './art.ts';
+import { logo } from './art.ts';
 import { ALLERGENS, DEPARTMENTS, type Event, type News, type Site } from './content.ts';
 import { html, raw, type Html } from './html.ts';
 import { strings, type Strings } from './strings.ts';
@@ -48,22 +48,21 @@ const home = (c: Context) => {
   const { site, t, lang } = c;
   const coming = site.events.filter((e) => e.end >= c.today);
   return html`<div class="hero">
-    <div><h1><span class="eyebrow">${t.welcome}</span> ${site.school.name}</h1>
+    <div><h1>${site.school.name}</h1>
     <p class="lead">${site.school.tagline[lang]}</p></div>
-    ${hillside}
+    <section class="today-card" aria-labelledby="h-today">
+      <h2 id="h-today">${t.todayAt}</h2>
+      <p id="today-line" hidden></p>
+      <p><a href="${href(c, 'today')}">${t.seeBells}</a></p>
+    </section>
   </div>
-  <section class="card today-card" aria-labelledby="h-today">
-    <h2 id="h-today">${t.todayAt}</h2>
-    <p id="today-line" hidden></p>
-    <p><a href="${href(c, 'today')}">${t.seeBells}</a></p>
-  </section>
   <div class="columns">
+    <section aria-labelledby="h-news"><h2 id="h-news">${t.latestNews}</h2>
+      ${newsList(c, site.news.slice(0, 3), 3)}
+      <p><a href="${href(c, 'news')}">${t.allNews}</a></p></section>
     <section aria-labelledby="h-coming"><h2 id="h-coming">${t.upcoming}</h2>
       ${coming.length ? html`<div data-limit="4">${eventList(c, coming.slice(0, 12))}</div>` : html`<p>${t.nothingPlanned}</p>`}
       <p><a href="${href(c, 'calendar')}">${t.allEvents}</a></p></section>
-    <section aria-labelledby="h-news"><h2 id="h-news">${t.latestNews}</h2>
-      ${newsList(c, site.news.slice(0, 2), 3)}
-      <p><a href="${href(c, 'news')}">${t.allNews}</a></p></section>
   </div>
   <section aria-labelledby="h-quick"><h2 id="h-quick">${t.quick}</h2>
     <ul class="quick">${(['lunch', 'staff', 'documents', 'contact'] as const).map((k) => html`<li><a href="${href(c, k)}">${t[k]}</a></li>`)}</ul></section>`;

@@ -10,7 +10,7 @@ The demo school, **Thistlewhistle School**, is invented. Its staff, address, pho
 
 | Bell schedule on a phone | Calendar, high school theme |
 | --- | --- |
-| <img src="screenshots/elementary-phone-today.png" width="260" alt="Phone screen showing the current time block and a countdown"> | <img src="screenshots/high-desktop-calendar.png" width="520" alt="Month calendar with serif headings and blue colours"> |
+| <img src="screenshots/elementary-phone-today.png" width="260" alt="Phone screen showing the current time block and a countdown"> | <img src="screenshots/high-desktop-calendar.png" width="520" alt="Month calendar with serif headings and dark red colours"> |
 
 ## What is in it
 
@@ -138,24 +138,23 @@ Measured on 22 December 2026 on an Apple silicon Mac (macOS 26.6, Node 24.24.0).
 | `npm run test:a11y` | 106 passed, no axe violations reported |
 | `npm run test:keyboard` | 19 passed |
 | `/usr/bin/time -p npm test` | 14.1 s for all three |
-| `npm run measure` (build) | 254 ms for one build of 26 pages, median of 5 |
+| `npm run measure` (build) | 269 ms for one build of 26 pages, median of 5 |
 
 `npm run measure` also loads pages in headless Chromium limited to 400 kbit/s, 400 ms delay and a 4× slower processor. This imitates a slow phone; it is not a test on a real one. The local server sends files uncompressed.
 
 | First visit | Requests | Size | Gzipped size | First paint | Loaded |
 | --- | --- | --- | --- | --- | --- |
-| Home | 6 | 31.5 kB | 10.8 kB | 1.1 s | 2.1 s |
-| Calendar | 6 | 67.6 kB | 12.0 kB | 1.3 s | 2.3 s |
-| Lunch | 5 | 26.1 kB | 7.4 kB | 1.1 s | 2.0 s |
-| Bell schedule | 6 | 29.1 kB | 10.1 kB | 1.1 s | 2.1 s |
+| Home | 6 | 30.1 kB | 10.3 kB | 1.1 s | 2.1 s |
+| Calendar | 6 | 67.5 kB | 11.9 kB | 1.3 s | 2.3 s |
+| Lunch | 5 | 26.0 kB | 7.3 kB | 1.1 s | 2.0 s |
+| Bell schedule | 6 | 29.1 kB | 10.0 kB | 1.1 s | 2.1 s |
 
-The offline copy, saved after the first visit, is 42 files: 282.2 kB (75.9 kB gzipped). These page figures were taken with that copy switched off.
+The offline copy, saved after the first visit, is 42 files: 279.3 kB (74.8 kB gzipped). These page figures were taken with that copy switched off.
 
 ## Limitations
 
 - The Spanish translation has not been reviewed by a fluent speaker.
 - Tested only in headless Chromium. Not tried in Safari or Firefox, on a real phone, on paper or with a screen reader. Screen readers may read the emergency banner twice.
-- The GitHub Actions workflow has not been run on GitHub yet.
 - There is no editing screen, and publishing needs someone to run the build.
 - On a very slow connection a saved copy of a page is shown after 4 seconds, which may not have the newest notice. A web host may also cache pages for a while.
 - One school year at a time.

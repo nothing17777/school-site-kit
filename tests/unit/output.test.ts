@@ -91,5 +91,5 @@ test('the builder refuses to delete a folder it did not make', () => {
 
 test('the high school theme changes the colours', () => {
   build({ content: 'content', out: join(temp, 'high'), theme: 'high', date: '2027-01-12' });
-  assert.match(readFileSync(join(temp, 'high/assets/style.css'), 'utf8'), /--primary:#14406b/);
+  assert.match(readFileSync(join(temp, 'high/assets/style.css'), 'utf8'), /--primary:#6d1524/);
 });

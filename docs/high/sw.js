@@ -1,4 +1,4 @@
-const VERSION="0b384e33dcb8";
+const VERSION="6f63f7f7ac6f";
 const FILES=["./","index.html","news.html","calendar.html","today.html","lunch.html","staff.html","documents.html","contact.html","search.html","news/2026-12-15-winter-break.html","news/2026-11-30-garden-helpers.html","news/2026-10-20-library-hours.html","documents/family-handbook.html","calendar.ics","assets/search-en.json","es/index.html","es/news.html","es/calendar.html","es/today.html","es/lunch.html","es/staff.html","es/documents.html","es/contact.html","es/search.html","es/news/2026-12-15-winter-break.html","es/news/2026-11-30-garden-helpers.html","es/news/2026-10-20-library-hours.html","es/documents/family-handbook.html","es/calendar.ics","assets/search-es.json","assets/style.css","assets/icon.svg","assets/flag.js","assets/menu.js","assets/today.js","assets/calendar.js","assets/staff.js","assets/find.js","assets/time.js","assets/search.js","files/supply-list.txt","files/supply-list.es.txt"];
 // Offline support. Network first, so visitors see a new emergency banner rather than a saved page.
                               
